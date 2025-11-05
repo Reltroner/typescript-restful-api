@@ -1,0 +1,14 @@
+# Node
+node_modules
+dist
+coverage
+
+# Environment
+.env
+
+# Logs
+logs
+*.log
+
+# Prisma
+prisma/dev.db
